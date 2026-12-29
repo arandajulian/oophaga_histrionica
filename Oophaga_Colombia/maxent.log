@@ -1,0 +1,1270 @@
+Wed Jan 28 18:24:08 COT 2026
+MaxEnt version 3.4.4
+Checking header of C:\Users\Julian David A\Downloads\Maxenbio\bio_01.asc
+Checking header of C:\Users\Julian David A\Downloads\Maxenbio\bio_04.asc
+Checking header of C:\Users\Julian David A\Downloads\Maxenbio\bio_07.asc
+Checking header of C:\Users\Julian David A\Downloads\Maxenbio\bio_15.asc
+Checking header of C:\Users\Julian David A\Downloads\Maxenbio\bio_16.asc
+Reading samples from Oophaga_histrionica.csv
+Read samples: max memory 3780640768, total allocated 255328256, free 240454736, used 14873520, increment 14873520
+Converting file C:\Users\Julian David A\Downloads\Maxenbio\bio_01.asc size 42377709, max memory = 3780640768
+Reading file bio_01.asc
+FLOAT, 1333210 pixels with data
+readGrid: max memory 3780640768, total allocated 729808896, free 330882584, used 398926312, increment 384052792
+Writing file C:\Users\Julian David A\Downloads\Maxenbio\maxent.cache\bio_01.mxe
+Time since start: 1.508
+Converting file C:\Users\Julian David A\Downloads\Maxenbio\bio_04.asc size 42360658, max memory = 3780640768
+Reading file bio_04.asc
+FLOAT, 1333210 pixels with data
+readGrid: max memory 3780640768, total allocated 1050673152, free 343232800, used 707440352, increment 308514040
+Writing file C:\Users\Julian David A\Downloads\Maxenbio\maxent.cache\bio_04.mxe
+Time since start: 2.698
+Converting file C:\Users\Julian David A\Downloads\Maxenbio\bio_07.asc size 40108109, max memory = 3780640768
+Reading file bio_07.asc
+FLOAT, 1333210 pixels with data
+readGrid: max memory 3780640768, total allocated 1562378240, free 1228991424, used 333386816, increment -374053536
+Writing file C:\Users\Julian David A\Downloads\Maxenbio\maxent.cache\bio_07.mxe
+Time since start: 3.724
+Converting file C:\Users\Julian David A\Downloads\Maxenbio\bio_15.asc size 42642900, max memory = 3780640768
+Reading file bio_15.asc
+FLOAT, 1333210 pixels with data
+readGrid: max memory 3780640768, total allocated 1562902528, free 1211360536, used 351541992, increment 18155176
+Writing file C:\Users\Julian David A\Downloads\Maxenbio\maxent.cache\bio_15.mxe
+Time since start: 4.873
+Converting file C:\Users\Julian David A\Downloads\Maxenbio\bio_16.asc size 20625586, max memory = 3780640768
+Reading file bio_16.asc
+FLOAT, 1333210 pixels with data
+readGrid: max memory 3780640768, total allocated 1562902528, free 366810976, used 1196091552, increment 844549560
+Writing file C:\Users\Julian David A\Downloads\Maxenbio\maxent.cache\bio_16.mxe
+Time since start: 6.121
+Extractor: max memory 3780640768, total allocated 1562902528, free 366461952, used 1196440576, increment 349024
+Extracting random background and sample data
+Warning: Sample at -77.66517, 2.94893 in Oophaga_histrionica.csv is missing some environmental data (e.g. bio_01)
+Warning: Skipping sample at -77.66517, 2.94893 which has no environmental data
+Warning: Sample at -78.303, 1.118 in Oophaga_histrionica.csv is missing some environmental data (e.g. bio_01)
+Warning: Skipping sample at -78.303, 1.118 which has no environmental data
+Time since start: 16.584
+1333210 points with values for all grids
+Adding samples to background in feature space
+Command line used: 
+Command line to repeat: java density.MaxEnt nowarnings noprefixes responsecurves jackknife "outputdirectory=C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia" "samplesfile=C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_histrionica.csv" "environmentallayers=C:\Users\Julian David A\Downloads\Maxenbio" noaskoverwrite replicates=5
+Species: Oophaga_histrionica_0 Oophaga_histrionica_1 Oophaga_histrionica_2 Oophaga_histrionica_3 Oophaga_histrionica_4
+Layers: bio_01 bio_04 bio_07 bio_15 bio_16
+Layertypes: Continuous Continuous Continuous Continuous Continuous
+responsecurves: true
+jackknife: true
+outputdirectory: C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia
+samplesfile: C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_histrionica.csv
+environmentallayers: C:\Users\Julian David A\Downloads\Maxenbio
+askoverwrite: false
+replicates: 5
+
+getSamples: max memory 3780640768, total allocated 1562902528, free 350353392, used 1212549136, increment 16108560
+Making features
+makeFeatures: max memory 3780640768, total allocated 1562902528, free 350353392, used 1212549136, increment 0
+Oophaga_histrionica_0: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1562902528, free 323324376, used 1239578152, increment 27029016
+linearPredictor: max memory 3780640768, total allocated 1562902528, free 323324376, used 1239578152, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1562902528, free 323324376, used 1239578152, increment 0
+Sequential: max memory 3780640768, total allocated 1562902528, free 323324376, used 1239578152, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 20.906
+500: time = 4,133000 loss = 7,298820 testLoss 7,127769
+Resulting gain: 1.932009466580653
+Projecting...
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_0.asc
+Time since start: 25.287
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_0.png
+Time since start: 26.357
+Oophaga_histrionica_0 response curves
+Response curve: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 1420820480, free 223083192, used 1197737288, increment -41840864
+Oophaga_histrionica_0 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1420820480, free 223083192, used 1197737288, increment 0
+linearPredictor: max memory 3780640768, total allocated 1420820480, free 223083192, used 1197737288, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1420820480, free 223083192, used 1197737288, increment 0
+Sequential: max memory 3780640768, total allocated 1420820480, free 223083192, used 1197737288, increment 0
+Initial loss: 9.230829038403499
+Time since start: 27.397
+260: time = 0,708000 loss = 8,832932
+Resulting gain: 0.39789731693479524
+Oophaga_histrionica_0 response curves
+Response curve: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 1358430208, free 1214233824, used 144196384, increment -1053540904
+Oophaga_histrionica_0 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1358430208, free 1214233824, used 144196384, increment 0
+linearPredictor: max memory 3780640768, total allocated 1358430208, free 1214233824, used 144196384, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1358430208, free 1214233824, used 144196384, increment 0
+Sequential: max memory 3780640768, total allocated 1358430208, free 1214233824, used 144196384, increment 0
+Initial loss: 9.230829038403499
+Time since start: 28.64
+340: time = 1,164000 loss = 7,939341
+Resulting gain: 1.2914876924693273
+Oophaga_histrionica_0 response curves
+Response curve: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 1358430208, free 740864120, used 617566088, increment 473369704
+Oophaga_histrionica_0 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1358430208, free 717549880, used 640880328, increment 23314240
+linearPredictor: max memory 3780640768, total allocated 1358430208, free 717549880, used 640880328, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1358430208, free 717549880, used 640880328, increment 0
+Sequential: max memory 3780640768, total allocated 1358430208, free 717549880, used 640880328, increment 0
+Initial loss: 9.230829038403499
+220: time = 0,285000 loss = 8,303958
+Resulting gain: 0.9268710858581279
+Oophaga_histrionica_0 response curves
+Response curve: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 1358430208, free 715808504, used 642621704, increment 1741376
+Oophaga_histrionica_0 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1358430208, free 715808504, used 642621704, increment 0
+linearPredictor: max memory 3780640768, total allocated 1358430208, free 715808504, used 642621704, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1358430208, free 715808504, used 642621704, increment 0
+Sequential: max memory 3780640768, total allocated 1358430208, free 715808504, used 642621704, increment 0
+Initial loss: 9.230829038403499
+Time since start: 30.99
+420: time = 1,928000 loss = 8,801823
+Resulting gain: 0.42900564944822506
+Oophaga_histrionica_0 response curves
+Response curve: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 1303379968, free 896310120, used 407069848, increment -235551856
+Oophaga_histrionica_0 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1303379968, free 896310120, used 407069848, increment 0
+linearPredictor: max memory 3780640768, total allocated 1303379968, free 896310120, used 407069848, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1303379968, free 896310120, used 407069848, increment 0
+Sequential: max memory 3780640768, total allocated 1303379968, free 896310120, used 407069848, increment 0
+Initial loss: 9.230829038403499
+Time since start: 32.224
+500: time = 1,163000 loss = 8,566535
+Resulting gain: 0.6642936198268465
+Oophaga_histrionica_0 response curves
+Jackknife: leave bio_01 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 1303379968, free 691561136, used 611818832, increment 204748984
+Oophaga_histrionica_0 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1303379968, free 691477632, used 611902336, increment 83504
+linearPredictor: max memory 3780640768, total allocated 1303379968, free 691477632, used 611902336, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1303379968, free 691477632, used 611902336, increment 0
+Sequential: max memory 3780640768, total allocated 1303379968, free 691477632, used 611902336, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 36.344
+500: time = 3,717000 loss = 7,409265 testLoss 7,320416
+Jackknife: leave bio_04 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 1198522368, free 799845784, used 398676584, increment -213225752
+Oophaga_histrionica_0 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1198522368, free 799845784, used 398676584, increment 0
+linearPredictor: max memory 3780640768, total allocated 1198522368, free 799845784, used 398676584, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1198522368, free 799845784, used 398676584, increment 0
+Sequential: max memory 3780640768, total allocated 1198522368, free 799845784, used 398676584, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 39.863
+500: time = 3,460000 loss = 7,602121 testLoss 7,423357
+Jackknife: leave bio_07 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 1173880832, free 206181712, used 967699120, increment 569022536
+Oophaga_histrionica_0 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1173880832, free 186824912, used 987055920, increment 19356800
+linearPredictor: max memory 3780640768, total allocated 1173880832, free 186824912, used 987055920, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1173880832, free 186824912, used 987055920, increment 0
+Sequential: max memory 3780640768, total allocated 1173880832, free 186824912, used 987055920, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 44.053
+500: time = 4,130000 loss = 7,402330 testLoss 7,209665
+Jackknife: leave bio_15 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 1021837312, free 559654776, used 462182536, increment -524873384
+Oophaga_histrionica_0 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1021837312, free 542792488, used 479044824, increment 16862288
+linearPredictor: max memory 3780640768, total allocated 1021837312, free 542792488, used 479044824, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1021837312, free 542792488, used 479044824, increment 0
+Sequential: max memory 3780640768, total allocated 1021837312, free 542792488, used 479044824, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 46.477
+500: time = 2,368000 loss = 7,381908 testLoss 7,193966
+Jackknife: leave bio_16 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 1002438656, free 200392576, used 802046080, increment 323001256
+Oophaga_histrionica_0 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 1002438656, free 184269616, used 818169040, increment 16122960
+linearPredictor: max memory 3780640768, total allocated 1002438656, free 184269616, used 818169040, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 1002438656, free 184269616, used 818169040, increment 0
+Sequential: max memory 3780640768, total allocated 1002438656, free 184269616, used 818169040, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 50.206
+500: time = 3,678000 loss = 7,470595 testLoss 7,279709
+Jackknife: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 877658112, free 256290032, used 621368080, increment -196800960
+Oophaga_histrionica_0 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 877658112, free 256256160, used 621401952, increment 33872
+linearPredictor: max memory 3780640768, total allocated 877658112, free 256256160, used 621401952, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 877658112, free 256256160, used 621401952, increment 0
+Sequential: max memory 3780640768, total allocated 877658112, free 256256160, used 621401952, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+260: time = 0,645000 loss = 8,832932 testLoss 8,647211
+Res.gain: 0.39789731693479524
+Jackknife: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 862453760, free 759301576, used 103152184, increment -518249768
+Oophaga_histrionica_0 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 862453760, free 759301576, used 103152184, increment 0
+linearPredictor: max memory 3780640768, total allocated 862453760, free 759301576, used 103152184, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 862453760, free 759301576, used 103152184, increment 0
+Sequential: max memory 3780640768, total allocated 862453760, free 759301576, used 103152184, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 51.964
+340: time = 1,069000 loss = 7,939341 testLoss 7,711178
+Res.gain: 1.2914876924693273
+Jackknife: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 862453760, free 280154912, used 582298848, increment 479146664
+Oophaga_histrionica_0 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 862453760, free 280154912, used 582298848, increment 0
+linearPredictor: max memory 3780640768, total allocated 862453760, free 280154912, used 582298848, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 862453760, free 280154912, used 582298848, increment 0
+Sequential: max memory 3780640768, total allocated 862453760, free 280154912, used 582298848, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+220: time = 0,276000 loss = 8,303958 testLoss 8,286424
+Res.gain: 0.9268710858581279
+Jackknife: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 862453760, free 278454816, used 583998944, increment 1700096
+Oophaga_histrionica_0 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 862453760, free 278454816, used 583998944, increment 0
+linearPredictor: max memory 3780640768, total allocated 862453760, free 278454816, used 583998944, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 862453760, free 278454816, used 583998944, increment 0
+Sequential: max memory 3780640768, total allocated 862453760, free 278454816, used 583998944, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 54.083
+420: time = 1,807000 loss = 8,801823 testLoss 8,685963
+Res.gain: 0.42900564944822506
+Jackknife: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 787480576, free 566198024, used 221282552, increment -362716392
+Oophaga_histrionica_0 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 787480576, free 566144352, used 221336224, increment 53672
+linearPredictor: max memory 3780640768, total allocated 787480576, free 566144352, used 221336224, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 787480576, free 566144352, used 221336224, increment 0
+Sequential: max memory 3780640768, total allocated 787480576, free 566144352, used 221336224, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+500: time = 0,925000 loss = 8,566535 testLoss 8,570069
+Res.gain: 0.6642936198268465
+Time since start: 55.123
+getSamples: max memory 3780640768, total allocated 787480576, free 391835128, used 395645448, increment 174309224
+Making features
+makeFeatures: max memory 3780640768, total allocated 787480576, free 391781632, used 395698944, increment 53496
+Oophaga_histrionica_1: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 787480576, free 379602328, used 407878248, increment 12179304
+linearPredictor: max memory 3780640768, total allocated 787480576, free 379602328, used 407878248, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 787480576, free 379602328, used 407878248, increment 0
+Sequential: max memory 3780640768, total allocated 787480576, free 379602328, used 407878248, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 59.409
+500: time = 4,229000 loss = 7,265903 testLoss 7,254287
+Resulting gain: 1.9648277495583253
+Projecting...
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_1.asc
+Time since start: 64.15
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_1.png
+Oophaga_histrionica_1 response curves
+Time since start: 65.383
+Response curve: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 614989824, free 433393312, used 181596512, increment -226281736
+Oophaga_histrionica_1 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 614989824, free 433376360, used 181613464, increment 16952
+linearPredictor: max memory 3780640768, total allocated 614989824, free 433376360, used 181613464, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 614989824, free 433376360, used 181613464, increment 0
+Sequential: max memory 3780640768, total allocated 614989824, free 433376360, used 181613464, increment 0
+Initial loss: 9.230731061623917
+400: time = 0,950000 loss = 8,774392
+Resulting gain: 0.4563385771637165
+Oophaga_histrionica_1 response curves
+Time since start: 66.403
+Response curve: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 614989824, free 191730168, used 423259656, increment 241646192
+Oophaga_histrionica_1 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 614989824, free 183207184, used 431782640, increment 8522984
+linearPredictor: max memory 3780640768, total allocated 614989824, free 183207184, used 431782640, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 614989824, free 183207184, used 431782640, increment 0
+Sequential: max memory 3780640768, total allocated 614989824, free 183207184, used 431782640, increment 0
+Initial loss: 9.230731061623917
+Time since start: 68.278
+500: time = 1,865000 loss = 7,898746
+Resulting gain: 1.3319850768815673
+Oophaga_histrionica_1 response curves
+Response curve: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 568852480, free 257210136, used 311642344, increment -120140296
+Oophaga_histrionica_1 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 568852480, free 257210136, used 311642344, increment 0
+linearPredictor: max memory 3780640768, total allocated 568852480, free 257210136, used 311642344, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 568852480, free 257210136, used 311642344, increment 0
+Sequential: max memory 3780640768, total allocated 568852480, free 257210136, used 311642344, increment 0
+Initial loss: 9.230731061623917
+200: time = 0,271000 loss = 8,320888
+Resulting gain: 0.9098428820859397
+Oophaga_histrionica_1 response curves
+Response curve: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 568852480, free 248067176, used 320785304, increment 9142960
+Oophaga_histrionica_1 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 568852480, free 248067176, used 320785304, increment 0
+linearPredictor: max memory 3780640768, total allocated 568852480, free 248067176, used 320785304, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 568852480, free 248067176, used 320785304, increment 0
+Sequential: max memory 3780640768, total allocated 568852480, free 248067176, used 320785304, increment 0
+Initial loss: 9.230731061623917
+Time since start: 70.482
+380: time = 1,796000 loss = 8,784818
+Resulting gain: 0.4459129452204831
+Oophaga_histrionica_1 response curves
+Response curve: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 536870912, free 118720480, used 418150432, increment 97365128
+Oophaga_histrionica_1 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 536870912, free 118720480, used 418150432, increment 0
+linearPredictor: max memory 3780640768, total allocated 536870912, free 118720480, used 418150432, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 536870912, free 118720480, used 418150432, increment 0
+Sequential: max memory 3780640768, total allocated 536870912, free 118720480, used 418150432, increment 0
+Initial loss: 9.230731061623917
+Time since start: 71.532
+500: time = 0,993000 loss = 8,614268
+Resulting gain: 0.6164633351386666
+Oophaga_histrionica_1 response curves
+Jackknife: leave bio_01 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 522715136, free 257970584, used 264744552, increment -153405880
+Oophaga_histrionica_1 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 522715136, free 257934880, used 264780256, increment 35704
+linearPredictor: max memory 3780640768, total allocated 522715136, free 257934880, used 264780256, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 522715136, free 257934880, used 264780256, increment 0
+Sequential: max memory 3780640768, total allocated 522715136, free 257934880, used 264780256, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 75.751
+500: time = 3,818000 loss = 7,399049 testLoss 7,329989
+Jackknife: leave bio_04 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 442499072, free 321563536, used 120935536, increment -143844720
+Oophaga_histrionica_1 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 442499072, free 316342752, used 126156320, increment 5220784
+linearPredictor: max memory 3780640768, total allocated 442499072, free 316342752, used 126156320, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 442499072, free 316342752, used 126156320, increment 0
+Sequential: max memory 3780640768, total allocated 442499072, free 316342752, used 126156320, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 79.105
+500: time = 3,297000 loss = 7,577023 testLoss 7,540025
+Jackknife: leave bio_07 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 387973120, free 88108032, used 299865088, increment 173708768
+Oophaga_histrionica_1 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 387973120, free 84029864, used 303943256, increment 4078168
+linearPredictor: max memory 3780640768, total allocated 387973120, free 84029864, used 303943256, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 387973120, free 84029864, used 303943256, increment 0
+Sequential: max memory 3780640768, total allocated 387973120, free 84029864, used 303943256, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 83.546
+500: time = 4,386000 loss = 7,360270 testLoss 7,364224
+Jackknife: leave bio_15 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 300941312, free 147679512, used 153261800, increment -150681456
+Oophaga_histrionica_1 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 300941312, free 142644224, used 158297088, increment 5035288
+linearPredictor: max memory 3780640768, total allocated 300941312, free 142644224, used 158297088, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 300941312, free 142644224, used 158297088, increment 0
+Sequential: max memory 3780640768, total allocated 300941312, free 142644224, used 158297088, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 86.03
+500: time = 2,428000 loss = 7,336242 testLoss 7,392253
+Jackknife: leave bio_16 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 269484032, free 102298864, used 167185168, increment 8888080
+Oophaga_histrionica_1 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 269484032, free 96817728, used 172666304, increment 5481136
+linearPredictor: max memory 3780640768, total allocated 269484032, free 96817728, used 172666304, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 269484032, free 96817728, used 172666304, increment 0
+Sequential: max memory 3780640768, total allocated 269484032, free 96817728, used 172666304, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 89.802
+500: time = 3,719000 loss = 7,446520 testLoss 7,383215
+Jackknife: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 246939648, free 107513936, used 139425712, increment -33240592
+Oophaga_histrionica_1 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 246939648, free 106120840, used 140818808, increment 1393096
+linearPredictor: max memory 3780640768, total allocated 246939648, free 106120840, used 140818808, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 246939648, free 106120840, used 140818808, increment 0
+Sequential: max memory 3780640768, total allocated 246939648, free 106120840, used 140818808, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+400: time = 0,896000 loss = 8,774392 testLoss 8,884520
+Res.gain: 0.4563385771637165
+Jackknife: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 241696768, free 121254816, used 120441952, increment -20376856
+Oophaga_histrionica_1 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 241696768, free 119947048, used 121749720, increment 1307768
+linearPredictor: max memory 3780640768, total allocated 241696768, free 119947048, used 121749720, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 241696768, free 119947048, used 121749720, increment 0
+Sequential: max memory 3780640768, total allocated 241696768, free 119947048, used 121749720, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 92.375
+500: time = 1,638000 loss = 7,898746 testLoss 7,885983
+Res.gain: 1.3319850768815673
+Jackknife: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 229113856, free 87704288, used 141409568, increment 19659848
+Oophaga_histrionica_1 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 229113856, free 86692784, used 142421072, increment 1011504
+linearPredictor: max memory 3780640768, total allocated 229113856, free 86692784, used 142421072, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 229113856, free 86692784, used 142421072, increment 0
+Sequential: max memory 3780640768, total allocated 229113856, free 86692784, used 142421072, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+200: time = 0,254000 loss = 8,320888 testLoss 8,221853
+Res.gain: 0.9098428820859397
+Jackknife: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 229113856, free 80212864, used 148900992, increment 6479920
+Oophaga_histrionica_1 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 229113856, free 78788448, used 150325408, increment 1424416
+linearPredictor: max memory 3780640768, total allocated 229113856, free 78706784, used 150407072, increment 81664
+FeaturedSpace: max memory 3780640768, total allocated 229113856, free 78706784, used 150407072, increment 0
+Sequential: max memory 3780640768, total allocated 229113856, free 78706784, used 150407072, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 94.336
+380: time = 1,676000 loss = 8,784818 testLoss 8,760376
+Res.gain: 0.4459129452204831
+Jackknife: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 238026752, free 82674800, used 155351952, increment 4944880
+Oophaga_histrionica_1 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 238026752, free 81390224, used 156636528, increment 1284576
+linearPredictor: max memory 3780640768, total allocated 238026752, free 81390224, used 156636528, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 238026752, free 81390224, used 156636528, increment 0
+Sequential: max memory 3780640768, total allocated 238026752, free 81390224, used 156636528, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+500: time = 0,902000 loss = 8,614268 testLoss 8,397659
+Res.gain: 0.6164633351386666
+Time since start: 95.348
+getSamples: max memory 3780640768, total allocated 234881024, free 77280080, used 157600944, increment 964416
+Making features
+makeFeatures: max memory 3780640768, total allocated 234881024, free 76223296, used 158657728, increment 1056784
+Oophaga_histrionica_2: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 234881024, free 69942032, used 164938992, increment 6281264
+linearPredictor: max memory 3780640768, total allocated 234881024, free 69942032, used 164938992, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 234881024, free 69942032, used 164938992, increment 0
+Sequential: max memory 3780640768, total allocated 234881024, free 69942032, used 164938992, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 99.686
+500: time = 4,287000 loss = 7,334628 testLoss 6,976570
+Resulting gain: 1.896102624643917
+Projecting...
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_2.asc
+Time since start: 104.572
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_2.png
+Time since start: 105.604
+Oophaga_histrionica_2 response curves
+Response curve: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 390070272, free 146351128, used 243719144, increment 78780152
+Oophaga_histrionica_2 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 390070272, free 142062680, used 248007592, increment 4288448
+linearPredictor: max memory 3780640768, total allocated 390070272, free 142062680, used 248007592, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 390070272, free 142062680, used 248007592, increment 0
+Sequential: max memory 3780640768, total allocated 390070272, free 142062680, used 248007592, increment 0
+Initial loss: 9.230731061623917
+Time since start: 106.851
+420: time = 0,998000 loss = 8,820916
+Resulting gain: 0.40981462563947524
+Oophaga_histrionica_2 response curves
+Response curve: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 433061888, free 136062640, used 296999248, increment 48991656
+Oophaga_histrionica_2 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 433061888, free 136047792, used 297014096, increment 14848
+linearPredictor: max memory 3780640768, total allocated 433061888, free 136047792, used 297014096, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 433061888, free 136047792, used 297014096, increment 0
+Sequential: max memory 3780640768, total allocated 433061888, free 136047792, used 297014096, increment 0
+Initial loss: 9.230731061623917
+Time since start: 108.551
+500: time = 1,631000 loss = 7,915324
+Resulting gain: 1.3154066351126321
+Oophaga_histrionica_2 response curves
+Response curve: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 404226048, free 129384392, used 274841656, increment -22172440
+Oophaga_histrionica_2 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 404226048, free 129359480, used 274866568, increment 24912
+linearPredictor: max memory 3780640768, total allocated 404226048, free 129359480, used 274866568, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 404226048, free 129359480, used 274866568, increment 0
+Sequential: max memory 3780640768, total allocated 404226048, free 129359480, used 274866568, increment 0
+Initial loss: 9.230731061623917
+320: time = 0,394000 loss = 8,321777
+Resulting gain: 0.9089541194083868
+Oophaga_histrionica_2 response curves
+Response curve: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 404226048, free 113633152, used 290592896, increment 15726328
+Oophaga_histrionica_2 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 404226048, free 113608240, used 290617808, increment 24912
+linearPredictor: max memory 3780640768, total allocated 404226048, free 113608240, used 290617808, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 404226048, free 113608240, used 290617808, increment 0
+Sequential: max memory 3780640768, total allocated 404226048, free 113608240, used 290617808, increment 0
+Initial loss: 9.230731061623917
+Time since start: 110.536
+300: time = 1,462000 loss = 8,796000
+Resulting gain: 0.43473116500735465
+Oophaga_histrionica_2 response curves
+Response curve: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 381157376, free 70607144, used 310550232, increment 19932424
+Oophaga_histrionica_2 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 381157376, free 70607144, used 310550232, increment 0
+linearPredictor: max memory 3780640768, total allocated 381157376, free 70607144, used 310550232, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 381157376, free 70607144, used 310550232, increment 0
+Sequential: max memory 3780640768, total allocated 381157376, free 70607144, used 310550232, increment 0
+Initial loss: 9.230731061623917
+Time since start: 111.618
+500: time = 1,025000 loss = 8,623165
+Resulting gain: 0.6075656996543319
+Oophaga_histrionica_2 response curves
+Jackknife: leave bio_01 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 373293056, free 65550712, used 307742344, increment -2807888
+Oophaga_histrionica_2 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 373293056, free 61641488, used 311651568, increment 3909224
+linearPredictor: max memory 3780640768, total allocated 373293056, free 61641488, used 311651568, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 373293056, free 61641488, used 311651568, increment 0
+Sequential: max memory 3780640768, total allocated 373293056, free 61641488, used 311651568, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 115.764
+500: time = 3,764000 loss = 7,449804 testLoss 7,147862
+Jackknife: leave bio_04 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 304611328, free 70474064, used 234137264, increment -77514304
+Oophaga_histrionica_2 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 304611328, free 65429688, used 239181640, increment 5044376
+linearPredictor: max memory 3780640768, total allocated 304611328, free 65429688, used 239181640, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 304611328, free 65429688, used 239181640, increment 0
+Sequential: max memory 3780640768, total allocated 304611328, free 65429688, used 239181640, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 119.204
+500: time = 3,383000 loss = 7,649604 testLoss 7,231464
+Jackknife: leave bio_07 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 259522560, free 55467560, used 204055000, increment -35126640
+Oophaga_histrionica_2 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 259522560, free 48762984, used 210759576, increment 6704576
+linearPredictor: max memory 3780640768, total allocated 259522560, free 48762984, used 210759576, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 259522560, free 48762984, used 210759576, increment 0
+Sequential: max memory 3780640768, total allocated 259522560, free 48762984, used 210759576, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 123.388
+500: time = 4,128000 loss = 7,425046 testLoss 7,116962
+Jackknife: leave bio_15 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 264765440, free 52968512, used 211796928, increment 1037352
+Oophaga_histrionica_2 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 264765440, free 49469232, used 215296208, increment 3499280
+linearPredictor: max memory 3780640768, total allocated 264765440, free 49387568, used 215377872, increment 81664
+FeaturedSpace: max memory 3780640768, total allocated 264765440, free 49387568, used 215377872, increment 0
+Sequential: max memory 3780640768, total allocated 264765440, free 49387568, used 215377872, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 125.837
+500: time = 2,394000 loss = 7,414765 testLoss 7,041363
+Jackknife: leave bio_16 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 238026752, free 66745648, used 171281104, increment -44096768
+Oophaga_histrionica_2 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 238026752, free 60563720, used 177463032, increment 6181928
+linearPredictor: max memory 3780640768, total allocated 238026752, free 60563720, used 177463032, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 238026752, free 60563720, used 177463032, increment 0
+Sequential: max memory 3780640768, total allocated 238026752, free 60563720, used 177463032, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 129.667
+500: time = 3,776000 loss = 7,492576 testLoss 7,188292
+Jackknife: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 234356736, free 21677592, used 212679144, increment 35216112
+Oophaga_histrionica_2 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 234356736, free 20525312, used 213831424, increment 1152280
+linearPredictor: max memory 3780640768, total allocated 234356736, free 20525312, used 213831424, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 234356736, free 20525312, used 213831424, increment 0
+Sequential: max memory 3780640768, total allocated 234356736, free 20525312, used 213831424, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+420: time = 0,950000 loss = 8,820916 testLoss 8,701770
+Res.gain: 0.40981462563947524
+Jackknife: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 229113856, free 28191728, used 200922128, increment -12909296
+Oophaga_histrionica_2 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 229113856, free 27024704, used 202089152, increment 1167024
+linearPredictor: max memory 3780640768, total allocated 229113856, free 26943040, used 202170816, increment 81664
+FeaturedSpace: max memory 3780640768, total allocated 229113856, free 26943040, used 202170816, increment 0
+Sequential: max memory 3780640768, total allocated 229113856, free 26943040, used 202170816, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 132.108
+500: time = 1,453000 loss = 7,915324 testLoss 7,811612
+Res.gain: 1.3154066351126321
+Jackknife: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 240123904, free 56210216, used 183913688, increment -18257128
+Oophaga_histrionica_2 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 240123904, free 54891224, used 185232680, increment 1318992
+linearPredictor: max memory 3780640768, total allocated 240123904, free 54891224, used 185232680, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 240123904, free 54891224, used 185232680, increment 0
+Sequential: max memory 3780640768, total allocated 240123904, free 54891224, used 185232680, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+320: time = 0,370000 loss = 8,321777 testLoss 8,227162
+Res.gain: 0.9089541194083868
+Jackknife: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 240123904, free 45230960, used 194892944, increment 9660264
+Oophaga_histrionica_2 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 240123904, free 43496928, used 196626976, increment 1734032
+linearPredictor: max memory 3780640768, total allocated 240123904, free 43496928, used 196626976, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 240123904, free 43496928, used 196626976, increment 0
+Sequential: max memory 3780640768, total allocated 240123904, free 43496928, used 196626976, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 133.904
+300: time = 1,397000 loss = 8,796000 testLoss 8,710810
+Res.gain: 0.43473116500735465
+Jackknife: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 228065280, free 33528376, used 194536904, increment -2090072
+Oophaga_histrionica_2 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 228065280, free 32516280, used 195549000, increment 1012096
+linearPredictor: max memory 3780640768, total allocated 228065280, free 32516280, used 195549000, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 228065280, free 32516280, used 195549000, increment 0
+Sequential: max memory 3780640768, total allocated 228065280, free 32516280, used 195549000, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 134.92
+500: time = 0,999000 loss = 8,623165 testLoss 8,388659
+Res.gain: 0.6075656996543319
+getSamples: max memory 3780640768, total allocated 225968128, free 46214104, used 179754024, increment -15794976
+Making features
+makeFeatures: max memory 3780640768, total allocated 225968128, free 45059152, used 180908976, increment 1154952
+Oophaga_histrionica_3: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 225968128, free 38927056, used 187041072, increment 6132096
+linearPredictor: max memory 3780640768, total allocated 225968128, free 38845384, used 187122744, increment 81672
+FeaturedSpace: max memory 3780640768, total allocated 225968128, free 38845384, used 187122744, increment 0
+Sequential: max memory 3780640768, total allocated 225968128, free 38845384, used 187122744, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 139.205
+500: time = 4,130000 loss = 7,226448 testLoss 7,463339
+Resulting gain: 2.004380545974473
+Projecting...
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_3.asc
+Time since start: 144.036
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_3.png
+Time since start: 145.071
+Oophaga_histrionica_3 response curves
+Response curve: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 297271296, free 219967832, used 77303464, increment -109819280
+Oophaga_histrionica_3 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 297271296, free 215737056, used 81534240, increment 4230776
+linearPredictor: max memory 3780640768, total allocated 297271296, free 215737056, used 81534240, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 297271296, free 215737056, used 81534240, increment 0
+Sequential: max memory 3780640768, total allocated 297271296, free 215737056, used 81534240, increment 0
+Initial loss: 9.230829038403499
+280: time = 0,699000 loss = 8,824170
+Resulting gain: 0.4066590595444062
+Oophaga_histrionica_3 response curves
+Time since start: 146.074
+Response curve: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 289406976, free 241165720, used 48241256, increment -33292984
+Oophaga_histrionica_3 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 289406976, free 241150048, used 48256928, increment 15672
+linearPredictor: max memory 3780640768, total allocated 289406976, free 241150048, used 48256928, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 289406976, free 241150048, used 48256928, increment 0
+Sequential: max memory 3780640768, total allocated 289406976, free 241150048, used 48256928, increment 0
+Initial loss: 9.230829038403499
+Time since start: 147.697
+500: time = 1,612000 loss = 7,887115
+Resulting gain: 1.3437140666478644
+Oophaga_histrionica_3 response curves
+Response curve: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 267911168, free 99266424, used 168644744, increment 120387816
+Oophaga_histrionica_3 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 267911168, free 99262016, used 168649152, increment 4408
+linearPredictor: max memory 3780640768, total allocated 267911168, free 99262016, used 168649152, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 267911168, free 99262016, used 168649152, increment 0
+Sequential: max memory 3780640768, total allocated 267911168, free 99262016, used 168649152, increment 0
+Initial loss: 9.230829038403499
+200: time = 0,281000 loss = 8,261907
+Resulting gain: 0.9689219648179517
+Oophaga_histrionica_3 response curves
+Response curve: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 267911168, free 90344752, used 177566416, increment 8917264
+Oophaga_histrionica_3 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 267911168, free 86678496, used 181232672, increment 3666256
+linearPredictor: max memory 3780640768, total allocated 267911168, free 86678496, used 181232672, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 267911168, free 86678496, used 181232672, increment 0
+Sequential: max memory 3780640768, total allocated 267911168, free 86678496, used 181232672, increment 0
+Initial loss: 9.230829038403499
+Time since start: 149.748
+320: time = 1,637000 loss = 8,762315
+Resulting gain: 0.468513714539176
+Oophaga_histrionica_3 response curves
+Response curve: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 239599616, free 190696704, used 48902912, increment -132329760
+Oophaga_histrionica_3 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 239599616, free 187624728, used 51974888, increment 3071976
+linearPredictor: max memory 3780640768, total allocated 239599616, free 187624728, used 51974888, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 239599616, free 187624728, used 51974888, increment 0
+Sequential: max memory 3780640768, total allocated 239599616, free 187624728, used 51974888, increment 0
+Initial loss: 9.230829038403499
+Time since start: 150.91
+500: time = 1,099000 loss = 8,539988
+Resulting gain: 0.6908412884936137
+Oophaga_histrionica_3 response curves
+Jackknife: leave bio_01 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 233832448, free 138969576, used 94862872, increment 42887984
+Oophaga_histrionica_3 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 233832448, free 133071224, used 100761224, increment 5898352
+linearPredictor: max memory 3780640768, total allocated 233832448, free 133071224, used 100761224, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 233832448, free 133071224, used 100761224, increment 0
+Sequential: max memory 3780640768, total allocated 233832448, free 133071224, used 100761224, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 155.145
+500: time = 3,867000 loss = 7,346654 testLoss 7,624676
+Jackknife: leave bio_04 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 175636480, free 73750040, used 101886440, increment 1125216
+Oophaga_histrionica_3 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 175636480, free 68164632, used 107471848, increment 5585408
+linearPredictor: max memory 3780640768, total allocated 175636480, free 68164632, used 107471848, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 175636480, free 68164632, used 107471848, increment 0
+Sequential: max memory 3780640768, total allocated 175636480, free 68164632, used 107471848, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 158.632
+500: time = 3,427000 loss = 7,509138 testLoss 7,874438
+Jackknife: leave bio_07 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 139460608, free 48338944, used 91121664, increment -16350184
+Oophaga_histrionica_3 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 139460608, free 43483064, used 95977544, increment 4855880
+linearPredictor: max memory 3780640768, total allocated 139460608, free 43483064, used 95977544, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 139460608, free 43483064, used 95977544, increment 0
+Sequential: max memory 3780640768, total allocated 139460608, free 43483064, used 95977544, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 163.037
+500: time = 4,325000 loss = 7,348289 testLoss 7,440667
+Jackknife: leave bio_15 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 133693440, free 43634712, used 90058728, increment -5918816
+Oophaga_histrionica_3 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 133693440, free 39212688, used 94480752, increment 4422024
+linearPredictor: max memory 3780640768, total allocated 133693440, free 39212688, used 94480752, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 133693440, free 39212688, used 94480752, increment 0
+Sequential: max memory 3780640768, total allocated 133693440, free 39212688, used 94480752, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 165.937
+500: time = 2,816000 loss = 7,327330 testLoss 7,443367
+Jackknife: leave bio_16 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 118489088, free 29033776, used 89455312, increment -5025440
+Oophaga_histrionica_3 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 117964800, free 53220616, used 64744184, increment -24711128
+linearPredictor: max memory 3780640768, total allocated 117964800, free 53138944, used 64825856, increment 81672
+FeaturedSpace: max memory 3780640768, total allocated 117964800, free 53138944, used 64825856, increment 0
+Sequential: max memory 3780640768, total allocated 117964800, free 53138944, used 64825856, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 170.098
+500: time = 4,102000 loss = 7,409215 testLoss 7,566558
+Jackknife: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 123207680, free 34256232, used 88951448, increment 24125592
+Oophaga_histrionica_3 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 123207680, free 33361056, used 89846624, increment 895176
+linearPredictor: max memory 3780640768, total allocated 123207680, free 33361056, used 89846624, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 123207680, free 32608280, used 90599400, increment 752776
+Sequential: max memory 3780640768, total allocated 123207680, free 32608280, used 90599400, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+280: time = 0,775000 loss = 8,824170 testLoss 8,687724
+Res.gain: 0.4066590595444062
+Jackknife: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 120586240, free 41518744, used 79067496, increment -11531904
+Oophaga_histrionica_3 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 120586240, free 40110792, used 80475448, increment 1407952
+linearPredictor: max memory 3780640768, total allocated 120586240, free 40110792, used 80475448, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 120586240, free 40110792, used 80475448, increment 0
+Sequential: max memory 3780640768, total allocated 120586240, free 40110792, used 80475448, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 172.569
+500: time = 1,651000 loss = 7,887115 testLoss 7,928535
+Res.gain: 1.3437140666478644
+Jackknife: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 125304832, free 36663136, used 88641696, increment 8166248
+Oophaga_histrionica_3 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 125304832, free 35857736, used 89447096, increment 805400
+linearPredictor: max memory 3780640768, total allocated 125304832, free 35776064, used 89528768, increment 81672
+FeaturedSpace: max memory 3780640768, total allocated 125304832, free 35776064, used 89528768, increment 0
+Sequential: max memory 3780640768, total allocated 125304832, free 35776064, used 89528768, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+200: time = 0,430000 loss = 8,261907 testLoss 8,471183
+Res.gain: 0.9689219648179517
+Jackknife: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 125304832, free 29453672, used 95851160, increment 6322392
+Oophaga_histrionica_3 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 125304832, free 27609272, used 97695560, increment 1844400
+linearPredictor: max memory 3780640768, total allocated 125304832, free 27527600, used 97777232, increment 81672
+FeaturedSpace: max memory 3780640768, total allocated 125304832, free 27527600, used 97777232, increment 0
+Sequential: max memory 3780640768, total allocated 125304832, free 27527600, used 97777232, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 174.687
+320: time = 1,654000 loss = 8,762315 testLoss 8,843479
+Res.gain: 0.468513714539176
+Jackknife: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 121634816, free 25231584, used 96403232, increment -1374000
+Oophaga_histrionica_3 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 121634816, free 23608352, used 98026464, increment 1623232
+linearPredictor: max memory 3780640768, total allocated 121634816, free 23608352, used 98026464, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 121634816, free 23608352, used 98026464, increment 0
+Sequential: max memory 3780640768, total allocated 121634816, free 23608352, used 98026464, increment 0
+Initial loss: 9.230829038403499
+Initial test loss: 9.230829038403499
+Time since start: 175.795
+500: time = 1,089000 loss = 8,539988 testLoss 8,755105
+Res.gain: 0.6908412884936137
+getSamples: max memory 3780640768, total allocated 119013376, free 19240816, used 99772560, increment 1746096
+Making features
+makeFeatures: max memory 3780640768, total allocated 119013376, free 17928752, used 101084624, increment 1312064
+Oophaga_histrionica_4: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 118489088, free 41878584, used 76610504, increment -24474120
+linearPredictor: max memory 3780640768, total allocated 118489088, free 41878584, used 76610504, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 118489088, free 41878584, used 76610504, increment 0
+Sequential: max memory 3780640768, total allocated 118489088, free 41878584, used 76610504, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 180.74
+500: time = 4,779000 loss = 7,264050 testLoss 7,247127
+Resulting gain: 1.9666810025505495
+Projecting...
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_4.asc
+Time since start: 186.231
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_4.png
+Time since start: 187.371
+Oophaga_histrionica_4 response curves
+Response curve: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 282591232, free 205401352, used 77189880, increment 579376
+Oophaga_histrionica_4 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 282591232, free 205386376, used 77204856, increment 14976
+linearPredictor: max memory 3780640768, total allocated 282591232, free 205304712, used 77286520, increment 81664
+FeaturedSpace: max memory 3780640768, total allocated 282591232, free 205304712, used 77286520, increment 0
+Sequential: max memory 3780640768, total allocated 282591232, free 205304712, used 77286520, increment 0
+Initial loss: 9.230731061623917
+Time since start: 188.743
+360: time = 1,068000 loss = 8,762310
+Resulting gain: 0.4684213689827619
+Oophaga_histrionica_4 response curves
+Response curve: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 276824064, free 147958368, used 128865696, increment 51579176
+Oophaga_histrionica_4 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 276824064, free 147944704, used 128879360, increment 13664
+linearPredictor: max memory 3780640768, total allocated 276824064, free 147944704, used 128879360, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 276824064, free 147944704, used 128879360, increment 0
+Sequential: max memory 3780640768, total allocated 276824064, free 147944704, used 128879360, increment 0
+Initial loss: 9.230731061623917
+Time since start: 190.642
+500: time = 1,834000 loss = 7,872517
+Resulting gain: 1.3582139630748804
+Oophaga_histrionica_4 response curves
+Response curve: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 249561088, free 204017616, used 45543472, increment -83335888
+Oophaga_histrionica_4 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 249561088, free 204000912, used 45560176, increment 16704
+linearPredictor: max memory 3780640768, total allocated 249561088, free 204000912, used 45560176, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 249561088, free 204000912, used 45560176, increment 0
+Sequential: max memory 3780640768, total allocated 249561088, free 204000912, used 45560176, increment 0
+Initial loss: 9.230731061623917
+340: time = 0,470000 loss = 8,327200
+Resulting gain: 0.9035314611488783
+Oophaga_histrionica_4 response curves
+Response curve: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 249561088, free 190091744, used 59469344, increment 13909168
+Oophaga_histrionica_4 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 249561088, free 187084952, used 62476136, increment 3006792
+linearPredictor: max memory 3780640768, total allocated 249561088, free 187084952, used 62476136, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 249561088, free 187084952, used 62476136, increment 0
+Sequential: max memory 3780640768, total allocated 249561088, free 187084952, used 62476136, increment 0
+Initial loss: 9.230731061623917
+Time since start: 192.678
+260: time = 1,403000 loss = 8,767592
+Resulting gain: 0.463139197009264
+Oophaga_histrionica_4 response curves
+Response curve: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 232259584, free 130319032, used 101940552, increment 39464416
+Oophaga_histrionica_4 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 232259584, free 127803840, used 104455744, increment 2515192
+linearPredictor: max memory 3780640768, total allocated 232259584, free 127803840, used 104455744, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 232259584, free 127803840, used 104455744, increment 0
+Sequential: max memory 3780640768, total allocated 232259584, free 127803840, used 104455744, increment 0
+Initial loss: 9.230731061623917
+Time since start: 193.803
+500: time = 1,061000 loss = 8,600779
+Resulting gain: 0.6299518302384595
+Oophaga_histrionica_4 response curves
+Jackknife: leave bio_01 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 225443840, free 174734888, used 50708952, increment -53746792
+Oophaga_histrionica_4 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 225443840, free 167633144, used 57810696, increment 7101744
+linearPredictor: max memory 3780640768, total allocated 225443840, free 167633144, used 57810696, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 225443840, free 167633144, used 57810696, increment 0
+Sequential: max memory 3780640768, total allocated 225443840, free 167633144, used 57810696, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 198.416
+500: time = 4,236000 loss = 7,410049 testLoss 7,272479
+Jackknife: leave bio_04 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 173539328, free 112479104, used 61060224, increment 3249528
+Oophaga_histrionica_4 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 173539328, free 106842736, used 66696592, increment 5636368
+linearPredictor: max memory 3780640768, total allocated 173539328, free 106842736, used 66696592, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 173539328, free 106842736, used 66696592, increment 0
+Sequential: max memory 3780640768, total allocated 173539328, free 106842736, used 66696592, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 202.221
+500: time = 3,736000 loss = 7,594040 testLoss 7,480213
+Jackknife: leave bio_07 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 148373504, free 70145856, used 78227648, increment 11531056
+Oophaga_histrionica_4 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 148373504, free 64873784, used 83499720, increment 5272072
+linearPredictor: max memory 3780640768, total allocated 148373504, free 64792120, used 83581384, increment 81664
+FeaturedSpace: max memory 3780640768, total allocated 148373504, free 64792120, used 83581384, increment 0
+Sequential: max memory 3780640768, total allocated 148373504, free 64792120, used 83581384, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 206.821
+500: time = 4,526000 loss = 7,353373 testLoss 7,385885
+Jackknife: leave bio_15 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 148897792, free 87480160, used 61417632, increment -22163752
+Oophaga_histrionica_4 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 148897792, free 83061944, used 65835848, increment 4418216
+linearPredictor: max memory 3780640768, total allocated 148897792, free 82980280, used 65917512, increment 81664
+FeaturedSpace: max memory 3780640768, total allocated 148897792, free 82980280, used 65917512, increment 0
+Sequential: max memory 3780640768, total allocated 148897792, free 82980280, used 65917512, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 209.424
+500: time = 2,546000 loss = 7,324096 testLoss 7,423544
+Jackknife: leave bio_16 out
+Making features
+makeFeatures: max memory 3780640768, total allocated 150994944, free 92216360, used 58778584, increment -7138928
+Oophaga_histrionica_4 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 150994944, free 87083280, used 63911664, increment 5133080
+linearPredictor: max memory 3780640768, total allocated 150994944, free 87001616, used 63993328, increment 81664
+FeaturedSpace: max memory 3780640768, total allocated 150994944, free 87001616, used 63993328, increment 0
+Sequential: max memory 3780640768, total allocated 150994944, free 87001616, used 63993328, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 213.402
+500: time = 3,906000 loss = 7,425998 testLoss 7,476858
+Jackknife: only bio_01
+Making features
+makeFeatures: max memory 3780640768, total allocated 185597952, free 70843176, used 114754776, increment 50761448
+Oophaga_histrionica_4 bio_01: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 185597952, free 69243680, used 116354272, increment 1599496
+linearPredictor: max memory 3780640768, total allocated 185597952, free 69243680, used 116354272, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 185597952, free 69243680, used 116354272, increment 0
+Sequential: max memory 3780640768, total allocated 185597952, free 69243680, used 116354272, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+360: time = 0,856000 loss = 8,762310 testLoss 8,937523
+Res.gain: 0.4684213689827619
+Jackknife: only bio_04
+Making features
+makeFeatures: max memory 3780640768, total allocated 180355072, free 74456360, used 105898712, increment -10455560
+Oophaga_histrionica_4 bio_04: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 180355072, free 72958600, used 107396472, increment 1497760
+linearPredictor: max memory 3780640768, total allocated 180355072, free 72958600, used 107396472, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 180355072, free 72958600, used 107396472, increment 0
+Sequential: max memory 3780640768, total allocated 180355072, free 72958600, used 107396472, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 215.871
+500: time = 1,573000 loss = 7,872517 testLoss 7,984644
+Res.gain: 1.3582139630748804
+Jackknife: only bio_07
+Making features
+makeFeatures: max memory 3780640768, total allocated 165675008, free 82899824, used 82775184, increment -24621288
+Oophaga_histrionica_4 bio_07: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 165675008, free 81637000, used 84038008, increment 1262824
+linearPredictor: max memory 3780640768, total allocated 165675008, free 81637000, used 84038008, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 165675008, free 81637000, used 84038008, increment 0
+Sequential: max memory 3780640768, total allocated 165675008, free 81637000, used 84038008, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+340: time = 0,388000 loss = 8,327200 testLoss 8,200255
+Res.gain: 0.9035314611488783
+Jackknife: only bio_15
+Making features
+makeFeatures: max memory 3780640768, total allocated 165675008, free 70949376, used 94725632, increment 10687624
+Oophaga_histrionica_4 bio_15: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 165675008, free 69488200, used 96186808, increment 1461176
+linearPredictor: max memory 3780640768, total allocated 165675008, free 69488200, used 96186808, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 165675008, free 69488200, used 96186808, increment 0
+Sequential: max memory 3780640768, total allocated 165675008, free 69488200, used 96186808, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 217.518
+260: time = 1,227000 loss = 8,767592 testLoss 8,824671
+Res.gain: 0.463139197009264
+Jackknife: only bio_16
+Making features
+makeFeatures: max memory 3780640768, total allocated 154664960, free 63955512, used 90709448, increment -5477360
+Oophaga_histrionica_4 bio_16: 
+Regularization values: linear/quadratic/product: 0.050, categorical: 0.250, threshold: 1.000, hinge: 0.500
+208 samples
+Density: max memory 3780640768, total allocated 154664960, free 62981664, used 91683296, increment 973848
+linearPredictor: max memory 3780640768, total allocated 154664960, free 62981664, used 91683296, increment 0
+FeaturedSpace: max memory 3780640768, total allocated 154664960, free 62981664, used 91683296, increment 0
+Sequential: max memory 3780640768, total allocated 154664960, free 62981664, used 91683296, increment 0
+Initial loss: 9.230731061623917
+Initial test loss: 9.230731061623917
+Time since start: 218.525
+500: time = 0,990000 loss = 8,600779 testLoss 8,448960
+Res.gain: 0.6299518302384595
+Creating average grid, stddev grid etc.
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_avg.asc
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_stddev.asc
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_min.asc
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_max.asc
+Writing file C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\Oophaga_histrionica_median.asc
+Time since start: 244.343
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_avg.png
+Time since start: 245.417
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_stddev.png
+Time since start: 246.46
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_min.png
+Time since start: 247.659
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_max.png
+Time since start: 248.735
+Writing C:\Users\Julian David A\OneDrive - Universidad Santo Tomás\Documentos\Modelo de nicho\Oophaga_Colombia\plots\Oophaga_histrionica_median.png
+Time since start: 249.797
+Oophaga_histrionica average response curves
+Ending

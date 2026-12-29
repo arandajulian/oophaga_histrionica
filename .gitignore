@@ -1,0 +1,17 @@
+# Sesión y caché de R / RStudio
+.RData
+.Rhistory
+.Rproj.user/
+
+# Caché y temporales de ArcGIS Pro
+.backups/
+GpMessages/
+ImportLog/
+Index/
+*.lock
+
+# Temporales de Office / sistema
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
